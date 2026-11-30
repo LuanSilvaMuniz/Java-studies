@@ -33,7 +33,20 @@ public class LoopPatterns {
 
         //Sentinel: is variable typed by the user, what marks when the loop should stop
 
-        
+        sum = 0;
+        counter = 0;
 
+        System.out.println("Type a number to sum: (-1 stops)");
+        int n = sc.nextInt();
+
+        while (n != -1) {  //-1 is the sentinel
+            sum += n;
+            counter++;
+            System.out.println("Type a number to sum: (-1 stops)");
+            n = sc.nextInt();
+        }
+
+        System.out.printf("Quantity: %d%n", counter);
+        System.out.printf("Sum  value: %d%n", sum);
     }
 }
