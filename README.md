@@ -8,8 +8,8 @@ Leave from scratch in Java to an intermediate level, focused on Object-oriented 
 
 | Semana | Theme | Mini project | Status |
 |--------|-------|---------------|--------|
-| 1 | Basic syntax and fundamentals| Calculadora de gorjeta | ✅ |
-| 2 | Flow control and loops | Jogo de adivinhação | 🚧 |
+| 1 | Basic syntax and fundamentals| Tip calculator| ✅ |
+| 2 | Flow control and loops | Guessing game| 🚧 |
 | ... | ... | ... | ... |
 
 ## How to run
