@@ -6,7 +6,7 @@ Leave from scratch in Java to an intermediate level, focused on Object-oriented 
 
 ## Progress
 
-| Semana | Theme | Mini project | Status |
+| Week | Theme | Mini project | Status |
 |--------|-------|---------------|--------|
 | 1 | Basic syntax and fundamentals| Tip calculator| ✅ |
 | 2 | Flow control and loops | Guessing game| 🚧 |
