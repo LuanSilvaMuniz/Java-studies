@@ -1,4 +1,4 @@
-package week02_flow_control.Project;
+package week02_flow_control.project;
 import java.util.Scanner;
 import java.util.Random;
 
