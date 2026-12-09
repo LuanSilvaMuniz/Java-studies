@@ -38,7 +38,8 @@ public class Declaration02 {
 
     // 'return' ends the method  instantly, so all the path needs to return something
 
-    /* Error: if number <= 0 do not return anything
+
+    /* Error: if number <= 0  it does not return anything
 
     public static String sign(int number) {
         if (number > 0) {
@@ -52,7 +53,7 @@ public class Declaration02 {
         if (number > 0) return "Positive";
         if (number == 0) return "Null";
         return "Not positive";
-    }
+    } //creating a return for every possible case is necessary
 
     public static void main(String[] args){
 

@@ -9,8 +9,9 @@ Leave from scratch in Java to an intermediate level, focused on Object-oriented 
 | Week | Theme | Mini project | Status |
 |--------|-------|---------------|--------|
 | 1 | Basic syntax and fundamentals| Tip calculator| ✅ |
-| 2 | Flow control and loops | Guessing game| 🚧 |
-| ... | ... | ... | ... |
+| 2 | Flow control and loops | Guessing game| ✅ |
+| 3 | Methods arrays and strings | Report card | 🚧 |
+| 4 | ... | ... | ... |
 
 ## How to run
 1. Clone the repository: `git clone <url>`

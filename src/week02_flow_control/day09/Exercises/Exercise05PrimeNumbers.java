@@ -7,13 +7,13 @@ public class Exercise05PrimeNumbers {
         //Count and print all the prime number from 1 to 100
 
         int counter;
-
+        int number = 100;
         System.out.println("=== PRIME NUMBERS ===");
-        for (int i = 1; i <= 100; i++) {
+        for (int i = 1; i <= number; i++) {
 
             counter = 0;
 
-            for (int j = 1; j <= 100; j++){
+            for (int j = 1; j <= number; j++){
                 if (i % j == 0) {
                     counter++;
                 }
