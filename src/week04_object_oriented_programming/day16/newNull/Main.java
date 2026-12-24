@@ -1,4 +1,4 @@
-package week04_object_oriented_programming.day16.NewNull;
+package week04_object_oriented_programming.day16.newNull;
 
 public class Main {
     public static void main(String[] args){
