@@ -1,0 +1,17 @@
+[ {
+  "name" : "Apple",
+  "value" : 0.99,
+  "avaible" : true
+}, {
+  "name" : "Tooth paste",
+  "value" : 9.99,
+  "avaible" : true
+}, {
+  "name" : "dental floss",
+  "value" : 4.59,
+  "avaible" : true
+}, {
+  "name" : "Chainsaw",
+  "value" : 299.99,
+  "avaible" : false
+} ]
