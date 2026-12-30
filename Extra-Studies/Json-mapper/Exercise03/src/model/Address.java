@@ -24,4 +24,9 @@ public class Address {
     public void setCountry(String country) {
         this.country = country;
     }
+
+    public void showData(){
+        System.out.println(city);
+        System.out.println(country);
+    }
 }
