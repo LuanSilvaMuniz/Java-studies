@@ -1,0 +1,7 @@
+{
+  "weapons": [
+    { "id": 1, "name": "Classic", "price": 0 },
+    { "id": 2, "name": "Sheriff", "price": 800 },
+    { "id": 3, "name": "Vandal", "price": 2900 }
+  ]
+}

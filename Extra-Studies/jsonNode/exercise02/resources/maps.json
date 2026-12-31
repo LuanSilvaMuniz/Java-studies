@@ -1,0 +1,8 @@
+{
+  "maps": [
+    { "id": 1, "name": "Ascent", "sites": 2 },
+    { "id": 2, "name": "Haven", "sites": 3 },
+    { "id": 3, "name": "Bind", "sites": 2 },
+    { "id": 4, "name": "Lotus", "sites": 3 }
+  ]
+}
